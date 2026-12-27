@@ -6,35 +6,51 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/picnic" />
     <link rel="stylesheet" href="style.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bangers&family=Open+Sans&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Open+Sans:wght@400;600&display=swap"
       rel="stylesheet"
     />
     <title>Josh Richardson - Composer / Sound Designer</title>
+    <meta
+      name="description"
+      content="Josh Richardson is a game audio lead, composer and sound designer in Nova Scotia, working on Threads of Time at Riyo Games. Listen to his reels."
+    />
   </head>
   <body>
     <header class="hero">
       <img
         src="img/Josh_At_Piano_Cartoon.jpg"
-        alt=""
-        srcset=""
+        alt="Cartoon of Josh writing music at an upright piano, with a rabbit on the windowsill"
         class="img-responsive"
       />
     </header>
     <main>
-      <h1>Josh Richardson</h1>
+      <div class="intro">
+        <div>
+          <h1>Josh Richardson</h1>
+          <p class="tagline">Game audio lead, composer &amp; sound designer</p>
+        </div>
+        <nav class="intro-links" aria-label="Contact links">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a
+            class="btn btn-outline"
+            href="https://www.linkedin.com/in/joshua-richardson-274136186/"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
 
       <div class="flex one two-600">
         <div>
           <article class="card">
             <header>
-              <h3>Music Reel</h3>
+              <h2>Music Reel</h2>
             </header>
             <div class="embed-container">
               <iframe
                 width="560"
                 height="315"
                 src="https://www.youtube.com/embed/wUt-XgwiX_4?si=jmSmAyeSwZ1wQI_c"
-                title="YouTube video player"
+                title="Music reel"
                 frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
@@ -46,14 +62,14 @@
         <div>
           <article class="card">
             <header>
-              <h3>Sound Design Reel</h3>
+              <h2>Sound Design Reel</h2>
             </header>
             <div class="embed-container">
               <iframe
                 width="560"
                 height="315"
                 src="https://www.youtube.com/embed/jWhlezrajk4"
-                title="YouTube video player"
+                title="Sound design reel"
                 frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
@@ -64,34 +80,106 @@
         </div>
       </div>
 
-      <h2>Bio</h2>
-      <p>
-        Game audio designer and composer with over 8 years of experience and 7
-        shipped titles including the acclaimed Bethesda mobile title Mighty
-        DOOM.
-      </p>
-      <p>
-        Skilled in sound design, implementation, music composition, music
-        production, and directing talent. Demonstrated experience working across
-        multiple platforms but with a particular passion for high quality mobile
-        game audio in the F2P space. Adept at working with IP&apos;s like DOOM,
-        Fallout, Quake, and AAA studios like Bethesda, id, and Microsoft Xbox,
-        as well as with indie games and studios. Strong arts and design
-        professional with a Master of Music and Bachelor of Music focused in
-        music theory and composition from Western University. Josh lives in
-        Halifax, Nova Scotia, Canada with his wife Jenny who is also in the
-        games industry.
-      </p>
+      <section>
+        <h2>Selected work</h2>
+        <article class="feature">
+          <div class="embed-container">
+            <iframe
+              src="https://www.youtube.com/embed/wdd8WTO_Atg"
+              title="Threads of Time trailer"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div>
+            <p class="credit">Now &middot; Riyo Games</p>
+            <h3>Threads of Time</h3>
+            <p>
+              Josh leads the audio on this upcoming RPG inspired by the
+              Japanese classics. He guides four composers and a team of sound
+              designers so the whole world sounds like one place.
+            </p>
+            <p>He also produced and edited the audio for this trailer.</p>
+          </div>
+        </article>
+        <div class="work-grid">
+          <article>
+            <p class="credit">Alpha Dog Games / Bethesda</p>
+            <h3>Mighty DOOM</h3>
+            <p>
+              Josh shaped the sound of DOOM&apos;s mobile spin-off from early
+              development through launch, including a 36-track soundtrack. More
+              than 7 million people have played it.
+            </p>
+          </article>
+          <article>
+            <p class="credit">Tiny Titan Studios</p>
+            <h3>Five games, concept to launch</h3>
+            <p>
+              Music, sound effects, voice direction and even a few creature
+              voices, in styles from orchestral to synthwave to retro JRPG.
+            </p>
+          </article>
+        </div>
+      </section>
 
-      <h2>Contact Me</h2>
-      <form name="contact" netlify>
-        <fieldset class="flex two">
-          <label><input type="name" placeholder="Name" /></label>
-          <label><input type="email" placeholder="Email" /></label>
-          <label><textarea placeholder="Say hi"></textarea></label>
-        </fieldset>
-        <button>Send</button>
-      </form>
+      <section class="about">
+        <div>
+          <h2>About</h2>
+          <p class="lead">
+            Josh has been making music and sound for games since 2017, with 7
+            shipped titles so far.
+          </p>
+          <p>
+            He enjoys the whole job: writing the music, designing the sounds,
+            directing the voices, and getting it all working in the game. Along
+            the way he has brought DOOM, Quake and Fallout to mobile players
+            and worked with small indie teams.
+          </p>
+          <p>
+            He&apos;s also a certified piano technician, so the piano up top is
+            no accident. Josh lives in the Halifax area of Nova Scotia with his
+            wife Jenny, who is also in the games industry.
+          </p>
+        </div>
+        <dl class="facts">
+          <dt>What he does</dt>
+          <dd>
+            Audio direction, composition, sound design, implementation and
+            voice direction
+          </dd>
+          <dt>Tools</dt>
+          <dd>Unreal Engine 5, Unity and FMOD</dd>
+          <dt>Education</dt>
+          <dd>
+            Master of Music and Bachelor of Music in theory and composition,
+            Western University
+          </dd>
+        </dl>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <form name="contact" method="POST" netlify>
+          <div class="form-row">
+            <label
+              >Name
+              <input type="text" name="name" autocomplete="name" required
+            /></label>
+            <label
+              >Email
+              <input type="email" name="email" autocomplete="email" required
+            /></label>
+          </div>
+          <label
+            >Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button>Send</button>
+        </form>
+      </section>
     </main>
     <script src="hero.js"></script>
   </body>
