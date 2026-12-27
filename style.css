@@ -166,6 +166,60 @@ section h3 {
     font-weight: 600;
 }
 
+.credits {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.credits th,
+.credits td {
+    padding: 0.7rem 1rem 0.7rem 0;
+    border-bottom: 1px solid rgba(252, 252, 214, 0.2);
+    background: none;
+    color: inherit;
+    text-align: left;
+    vertical-align: top;
+}
+
+.credits thead th {
+    color: #e8b96a;
+    font-weight: 600;
+}
+
+.credits tbody tr {
+    background: none;
+}
+
+@media (max-width: 599px) {
+    .credits thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    .credits tbody tr,
+    .credits tbody th,
+    .credits tbody td {
+        display: block;
+    }
+
+    .credits tbody tr {
+        padding: 0.75rem 0;
+        border-bottom: 1px solid rgba(252, 252, 214, 0.2);
+    }
+
+    .credits tbody th,
+    .credits tbody td {
+        padding: 0;
+        border: 0;
+    }
+}
+
 .about {
     display: grid;
     gap: 2.5rem;
