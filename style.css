@@ -10,8 +10,21 @@ main {
 }
 
 .hero {
+    position: relative;
     max-height: 550px;
     overflow: hidden;
+}
+
+.hero-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+}
+
+.hero-animation[hidden] {
+    display: none;
 }
 
 .img-responsive {
